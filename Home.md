@@ -1,8 +1,10 @@
-This wiki provides supplemental information about this Bitbucket repository.
+# Wiki of the Python API for PRCS
+
+This wiki provides supplemental information about this repository.
 
 Read also the [README][] file.
 
-[README]: https://bitbucket.org/vx68k/prcslib.py/src/master/README.md
+[README]: https://github.com/vx68k/prcslib.py/blob/master/README.md
 
 ---
 
