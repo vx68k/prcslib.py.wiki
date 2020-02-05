@@ -2,9 +2,9 @@
 
 This wiki provides supplemental information about this repository.
 
-Read also the [README][] file.
+See the [README file][].
 
-[README]: https://github.com/vx68k/prcslib.py/blob/master/README.md
+[README file]: https://github.com/vx68k/prcslib.py/blob/master/README.md
 
 ---
 
