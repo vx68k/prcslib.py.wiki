@@ -1,6 +1,6 @@
 # Wiki of the Python API for PRCS
 
-[![(Build status)](https://dev.azure.com/kazssym/hg-convert-prcs/_apis/build/status/vx68k.prcslib.py?branchName=master&jobName=Build)](https://dev.azure.com/kazssym/hg-convert-prcs/_build/latest?definitionId=3&branchName=master)
+[![(Build status)](https://dev.azure.com/kazssym/PRCS%20Salvage/_apis/build/status/vx68k.prcslib.py?branchName=master&jobName=Build)](https://dev.azure.com/kazssym/PRCS%20Salvage/_build/latest?definitionId=3&branchName=master)
 
 See the [README file][].
 
