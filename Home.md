@@ -1,5 +1,7 @@
 # Wiki of the Python API for PRCS
 
+[![(Build status)](https://dev.azure.com/kazssym/hg-convert-prcs/_apis/build/status/vx68k.prcslib.py?branchName=master&jobName=Build)](https://dev.azure.com/kazssym/hg-convert-prcs/_build/latest?definitionId=3&branchName=master)
+
 This wiki provides supplemental information about this repository.
 
 See the [README file][].
